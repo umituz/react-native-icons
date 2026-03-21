@@ -1,6 +1,6 @@
 {
   "name": "@umituz/react-native-icons",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Package-agnostic icon system for React Native with support for multiple icon providers",
   "main": "build/index.js",
   "types": "build/index.d.ts",
@@ -50,6 +50,9 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/umituz/react-native-icons"
+    "url": "git+https://github.com/umituz/react-native-icons.git"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
