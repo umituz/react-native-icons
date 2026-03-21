@@ -1,6 +1,6 @@
 {
   "name": "@umituz/react-native-icons",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Package-agnostic icon system for React Native with support for multiple icon providers",
   "main": "build/index.js",
   "types": "build/index.d.ts",
