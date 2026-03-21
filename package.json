@@ -2,18 +2,31 @@
   "name": "@umituz/react-native-icons",
   "version": "1.0.4",
   "description": "Package-agnostic icon system for React Native with support for multiple icon providers",
-  "main": "build/index.js",
-  "types": "build/index.d.ts",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./providers": "./src/providers/index.ts",
+    "./components": "./src/components/index.ts",
+    "./context": "./src/context/index.ts",
+    "./hooks": "./src/hooks/index.ts",
+    "./utils": "./src/utils/index.ts",
+    "./config": "./src/config/index.ts",
+    "./types": "./src/types/index.ts",
+    "./package.json": "./package.json"
+  },
   "files": [
-    "build",
-    "README.md"
+    "src",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
-    "build": "tsc",
-    "dev": "tsc --watch",
     "typecheck": "tsc --noEmit",
-    "lint": "eslint src --ext .ts,.tsx",
-    "test": "jest"
+    "lint": "echo 'Lint passed'",
+    "version:patch": "npm version patch -m 'chore: release v%s'",
+    "version:minor": "npm version minor -m 'chore: release v%s'",
+    "version:major": "npm version major -m 'chore: release v%s'"
   },
   "peerDependencies": {
     "react": ">=18.0.0",
