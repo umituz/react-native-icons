@@ -1,0 +1,1 @@
+export { IconNameNormalizer } from "./iconNameNormalizer";
